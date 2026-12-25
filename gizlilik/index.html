@@ -27,6 +27,7 @@
 <header><a href="../">Manen</a></header>
 <main>
 <h1>Manen Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+<p><a href="#english">English</a></p>
 <p><strong>Yürürlük tarihi:</strong> 25 Aralık 2026</p>
 <p>Bu belge; Manen mobil uygulamasının ("Uygulama") kişisel verileri nasıl işlediğini açıklayan Gizlilik Politikası ile 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında hazırlanan Aydınlatma Metni'ni birlikte içerir. Bu metin bilgilendirme içindir, onayınız istenmez. Açık rıza gereken yerde rızanız uygulama içinde ayrıca sorulur. Metin, Manen'in iPhone (App Store) ve Android (Google Play) sürümlerini kapsar.</p>
 <h2>1. Veri Sorumlusunun Kimliği</h2>
@@ -79,6 +80,7 @@
 <h3>3.4. Teknik Veriler</h3>
 <ul>
 <li><strong>Bildirim cihaz belirteci (APNs token):</strong> Anlık bildirim almayı seçtiğinizde, bildirimlerin cihazınıza ulaştırılabilmesi için Apple Anlık Bildirim Servisi (APNs) cihaz belirteci saklanır. Android sürümünde çember bildirimi bulunmadığından belirteç alınmaz; namaz vakti hatırlatmaları telefonun kendisinde kurulur.</li>
+<li><strong>Açık rıza kaydı:</strong> 2.0 sürümünden itibaren Çember ve defter yedeği için açık rıza verdiğiniz tarih, hesabınızla birlikte saklanır.</li>
 <li><strong>Bildirim tercihleri:</strong> Hangi sosyal bildirim kategorilerini açtığınız bilgisi.</li>
 <li><strong>Bağlantı meta verileri:</strong> Uygulama internet üzerinden sunuculara bağlandığında, teknik olarak zorunlu şekilde cihazınızın IP adresi ilgili hizmete iletilir.</li>
 </ul>
@@ -183,6 +185,166 @@
 <p>Bu belge zaman zaman güncellenebilir. Önemli değişikliklerde, güncellenmiş belgenin yürürlük tarihi bu sayfada değiştirilir ve gerektiğinde Uygulama içinde veya bu sayfada bilgilendirme yapılır. Açık rıza gerektiren yeni bir işleme olursa rızanız yeniden istenir.</p>
 <h2>18. İletişim</h2>
 <p>Bu belge veya kişisel verilerinizin işlenmesi hakkında sorularınız için Abdurrezzak Kargı ile abdurrezzakkargi@gmail.com adresi üzerinden iletişime geçebilirsiniz.</p>
+<section id="english" lang="en" style="margin-top:64px;padding-top:40px;border-top:1px solid var(--soft)">
+<h1>Manen Privacy Policy and Data Protection Notice</h1>
+<p><strong>Effective date:</strong> 25 December 2026</p>
+<p>This document contains both the Privacy Policy explaining how the Manen mobile app (the "App") processes personal data and the information notice required by the Turkish Personal Data Protection Law No. 6698 ("KVKK"). It is provided for your information and you are not asked to accept it. Where explicit consent is required, it is requested separately inside the App. It covers the iPhone (App Store) and Android (Google Play) versions of Manen. If this translation and the Turkish text differ, the Turkish text applies.</p>
+<h2>1. Data controller</h2>
+<p>Your personal data is processed by the independent developer Abdurrezzak Kargı as data controller under the KVKK.</p>
+<ul>
+<li><strong>Data controller:</strong> Abdurrezzak Kargı</li>
+<li><strong>Contact and requests:</strong> abdurrezzakkargi@gmail.com</li>
+</ul>
+<p>Requests under the KVKK are accepted by e-mail.</p>
+<h2>2. General principles</h2>
+<ul>
+<li>The App contains no advertising network, behavioural analytics or user tracking software (SDK).</li>
+<li>Your personal data is not sold, and is not rented or transferred to third parties for marketing.</li>
+<li>Only the data needed to provide the features you choose to use is processed.</li>
+<li>Access to data stored on the server is limited by authentication and by row level security rules in the database.</li>
+</ul>
+<h2>3. Personal data we process</h2>
+<p>The App processes the categories of data below. Which data is processed depends on the features you use.</p>
+<h3>3.1. Identity and account data</h3>
+<ul>
+<li><strong>E-mail address:</strong> Stored in the authentication service (Supabase Auth) when you sign up by e-mail. If you use Sign in with Apple, the real or private relay e-mail address provided by Apple may be included in your authentication record.</li>
+<li><strong>Display name:</strong> The name you choose to be shown to people in your circle.</li>
+<li><strong>Public ID (App ID):</strong> The nine-character public invite ID used to add friends.</li>
+<li><strong>Authentication details:</strong> When you sign up by e-mail, your password is stored in encrypted form by the authentication service. The developer cannot see your password.</li>
+</ul>
+<h3>3.2. Social connection data</h3>
+<ul>
+<li>Your friendships (circle).</li>
+<li>Friend requests you send and receive, and their status.</li>
+<li>Prayer invitations (from whom, to whom, which prayer, which date, and whether it was seen).</li>
+<li><strong>Reports and blocks:</strong> The person, dhikr circle or prayer request you report and the reason you choose; the people you block. Only the developer sees reports.</li>
+<li><strong>Your "Let others find me by my code" setting:</strong> If you turn it off, nobody can find you with your invite code.</li>
+</ul>
+<h3>3.3. Content data</h3>
+<ul>
+<li><strong>Prayer requests:</strong> The text you share, whether the request is anonymous (in the previous iPhone version), whether it is addressed to one person or to your whole circle, and its edit history if there is one.</li>
+<li><strong>"Prayed" records ("Ameen" in the previous version):</strong> The record created when you respond to a prayer request.</li>
+<li><strong>Dhikr circle data:</strong> The name, dhikr text and target of the dhikr circles you create or join, and your own contribution; invitations and reminders sent to members.</li>
+</ul>
+<p>See also Section 5 on the sensitivity of prayer requests.</p>
+<h3>3.3.1. Your personal worship ledger (a backup only you can see)</h3>
+<p>The personal worship records you keep in the App are stored on your device first. So that they are not lost when you change devices or reinstall the App, a backup of these records can be kept on the server (Supabase), linked to your account. From version 2.0 the backup is off by default and starts only if you turn on "Back up my ledger to my account"; when you turn it off, the copy on the server is deleted. In the previous iPhone version the backup starts when you sign in to your account. The records backed up are:</p>
+<ul>
+<li>Your qada ledger (remaining and completed counts for each prayer).</li>
+<li>The prayers you marked as performed (which prayer, which day, when it was marked, and whether it was performed in congregation).</li>
+<li>Your Qur'an reading goals and progress.</li>
+<li>Your personal dhikr list (outside dhikr circles), targets and counts.</li>
+</ul>
+<p>This backup is open only to you: under row level security rules no other user can read it, it is not shown to the people in your circle, and it is not used for ranking, statistics or comparison. When you delete your account, this backup is permanently deleted too (see Section 12).</p>
+<h3>3.4. Technical data</h3>
+<ul>
+<li><strong>Notification device token (APNs token):</strong> If you choose to receive push notifications, the Apple Push Notification service device token is stored so that notifications can reach your device. The Android version has no circle notifications, so no token is collected there; prayer time reminders are scheduled on the phone itself.</li>
+<li><strong>Consent record:</strong> From version 2.0, the date you gave explicit consent for Circle and for the ledger backup is stored with your account.</li>
+<li><strong>Notification preferences:</strong> Which categories of social notifications you have turned on.</li>
+<li><strong>Connection metadata:</strong> When the App connects to servers over the internet, your device's IP address is necessarily sent to the service concerned.</li>
+</ul>
+<h2>4. Your location stays on your device</h2>
+<p>How your location is handled is central to the App's approach to privacy.</p>
+<ul>
+<li>The raw coordinates (latitude and longitude) used for the qibla compass and to find your area are not sent to the developer's servers (Supabase) or to the prayer time service. Coordinates stay on your device.</li>
+<li>The qibla direction is calculated on your device, using its compass and location hardware.</li>
+<li>If you choose your area by GPS, the latest location fix is kept only in local preferences on your device, so that a significant move can be noticed.</li>
+<li>To turn your location into a district name (reverse geocoding), the phone's system service is used: Apple's on iPhone, Google's on Android. During this step the coordinates are processed by Apple or Google under their own privacy terms.</li>
+<li>Location permission is requested only when you use the feature that needs it (the Qibla tab or choosing your area by GPS). You can withdraw it at any time in your device settings.</li>
+</ul>
+<h3>4.1. Source of prayer times</h3>
+<p>Prayer times are not calculated on your device. Prayer times and the country, city and district lists are fetched by district ID from a third-party service (ezanvakti.emushaf.net; ezanvakti.imsakiyem.com for yearly times and when the first service does not respond). Your raw coordinates and account data are not shared in these requests; your selected district or city and your device's IP address are technically sent to that service.</p>
+<h2>5. Sensitivity of prayer requests</h2>
+<p>Prayer requests are texts you write freely. By their nature they may contain information relating to special categories of (sensitive) personal data, such as health, family situation, belief and religious practice. As this is a worship app, using the App may in itself indicate religious belief.</p>
+<ul>
+<li>Prayer requests are stored on the server and can be seen only by the people in the circle you choose, under row level security rules in the database. When you share anonymously, the author's identity is not shown to the circle.</li>
+<li>Who can see that someone said "Ameen" to a request depends on the type of request: for requests open to the whole circle the author sees only a total; for requests addressed to one person, or with supporters, the author may see a limited list of supporters (name and time).</li>
+<li>The processing of such sensitive content is based on your explicit consent, as explained in Section 7. You can avoid this processing by choosing not to use prayer requests.</li>
+<li>The App tries to detect and block unsuitable content in prayer requests, such as personal contact details, bank or IBAN details and requests for money, on the device and without sending any data off it.</li>
+</ul>
+<h2>6. Purposes of processing</h2>
+<p>Your personal data is processed for the following purposes:</p>
+<ul>
+<li>Creating your account and verifying your identity.</li>
+<li>Setting up and managing circle (friend) relationships.</li>
+<li>Providing social worship features such as prayer invitations, prayer requests, "Ameen" and dhikr circles.</li>
+<li>Delivering push notifications to your device where you have chosen them.</li>
+<li>Providing prayer times, qibla and area selection.</li>
+<li>Preventing misuse and keeping the service secure.</li>
+<li>Meeting legal obligations.</li>
+</ul>
+<h2>7. Legal grounds</h2>
+<p>Under Articles 5 and 6 of the KVKK, processing is based on the following grounds:</p>
+<ul>
+<li><strong>Performance of a contract (KVKK Art. 5/2-c):</strong> Processing data that is necessary to provide the features you choose to use, such as your account, circle relationships, invitations, dhikr contributions and notification token.</li>
+<li><strong>Legitimate interest (KVKK Art. 5/2-f):</strong> Keeping the service secure and preventing misuse.</li>
+<li><strong>Legal obligation (KVKK Art. 5/2-ç):</strong> Meeting obligations arising from applicable law.</li>
+<li><strong>Explicit consent (KVKK Art. 5/1 and Art. 6/3-a):</strong> Processing data that may be of a special category, such as the content of prayer requests, your dhikr counts in dhikr circles and the backup of your worship ledger, and hosting data abroad (see Section 8), is based on your explicit consent.</li>
+</ul>
+<p>Where processing is based on explicit consent, you can withdraw your consent at any time. Withdrawing it may affect the availability of the features concerned.</p>
+<h2>8. Transfers and hosting abroad</h2>
+<h3>8.1. Service providers</h3>
+<p>The App uses the following providers in order to work:</p>
+<ul>
+<li><strong>Supabase:</strong> The server infrastructure where account, social connection, content and notification token data is stored (as hosting and authentication provider).</li>
+<li><strong>Apple (APNs):</strong> Delivering push notifications to your device; also Apple system services for Sign in with Apple, geocoding, notifications and widgets.</li>
+<li><strong>Google:</strong> Finding the district from your location in the Android version, and distributing the App on Google Play.</li>
+<li><strong>Prayer time services (ezanvakti.emushaf.net, ezanvakti.imsakiyem.com):</strong> Fetching prayer times and area lists. Your account data and coordinates are not sent to these services.</li>
+</ul>
+<h3>8.2. Transfer abroad and explicit consent</h3>
+<p>Your data stored on the server is hosted on the provider's servers outside Türkiye. The hosting region is Frankfurt, Germany (eu-central-1). Your account and content data is therefore considered to be transferred abroad within the meaning of the KVKK.</p>
+<p>This transfer is protected by technical measures such as encryption in transit with TLS and access limited by authorisation rules. Under the KVKK provisions on transfers abroad, where there is no adequacy decision or appropriate safeguard, this transfer is carried out on the basis of your explicit consent. Before you start using circle features, you are asked separately for your explicit consent to your data being hosted on servers abroad. If you do not give explicit consent, the server-based social features cannot be used.</p>
+<h2>9. Push notifications</h2>
+<ul>
+<li>Push notifications are optional and are sent only if you give notification permission.</li>
+<li>Social notification categories (prayer requests, "Ameen" notifications, prayer invitations and notifications that a prayer was performed) can be turned on and off separately in Settings.</li>
+<li>Notifications may contain information such as the sender's display name or first name, the prayer you are invited to and the ID of the related record. The text of prayer requests is not carried in the notification.</li>
+</ul>
+<h2>10. Data security</h2>
+<ul>
+<li>Data is sent between your device and the servers encrypted with TLS.</li>
+<li>Access to data on the server is limited by authentication and row level security rules; users can see only their own data or data shared by their circles.</li>
+<li>Data stored on the server is not end-to-end encrypted. We state this openly for the sake of transparency.</li>
+<li>No method of transfer or storage is completely secure; reasonable technical and organisational measures are applied.</li>
+</ul>
+<h2>11. Retention and deletion</h2>
+<ul>
+<li>Your account and content data is stored for as long as your account is active.</li>
+<li>Prayer requests disappear from your circle after seven days. The record is not deleted; only you can see it in your past requests. It is also deleted from the server when you delete the request or your account.</li>
+<li>When you delete your account, the related server records are deleted as explained in Section 12.</li>
+<li>Some records may be kept for limited periods to the extent required by law.</li>
+</ul>
+<h2>12. Deleting your account and data</h2>
+<ul>
+<li>You can delete your account in the App with the "Delete my account" button on the account screen in Settings. If the App is not on your phone, follow the steps on the <a href="../hesap-silme/#english">account deletion page</a>.</li>
+<li>Deleting your account permanently deletes the related server records, including your profile, circle relationships, requests and invitations you sent and received, prayer requests and "Ameen" records, dhikr contributions, the backup of your personal worship ledger (see Section 3.3.1) and notification tokens.</li>
+<li>If you used Sign in with Apple, you can also remove the App's access to your Apple Account on your iPhone in Settings &gt; (your name) &gt; Sign-In &amp; Security &gt; Sign in with Apple.</li>
+<li>Local data such as cached prayer times, chosen locations and other preferences may stay on that device until you remove the App or clear its data.</li>
+</ul>
+<h2>13. Children's privacy</h2>
+<p>The App is intended for a general audience and is not specifically directed at children. The App does not knowingly collect personal data from children. If you believe that a child's data has been processed without consent, you can contact us at abdurrezzakkargi@gmail.com to have it removed.</p>
+<h2>14. Your rights (KVKK Art. 11)</h2>
+<p>Under Article 11 of the KVKK, you have the following rights regarding your personal data, which you can exercise by applying to the data controller:</p>
+<ul>
+<li>To learn whether your personal data is processed.</li>
+<li>To request information if it has been processed.</li>
+<li>To learn the purpose of processing and whether the data is used in line with that purpose.</li>
+<li>To know the third parties in Türkiye or abroad to whom the data is transferred.</li>
+<li>To request correction if the data is incomplete or inaccurate.</li>
+<li>To request erasure or destruction under the conditions set out in the KVKK.</li>
+<li>To request that third parties to whom the data was transferred be notified of correction, erasure or destruction.</li>
+<li>To object to a result against you that arises from the data being analysed solely by automated systems.</li>
+<li>To claim compensation if you suffer damage because the data was processed unlawfully.</li>
+</ul>
+<h2>15. How to apply (KVKK Art. 13)</h2>
+<p>You can send requests concerning the rights listed in Section 14 to abdurrezzakkargi@gmail.com. Your application is concluded within the periods set out in the KVKK and related legislation and, as a rule, free of charge. So that your request can be assessed, please state clearly the information that verifies your identity and the subject of your request.</p>
+<h2>16. Third-party links</h2>
+<p>Some content in the App may contain links to third-party websites to show a source (for example Qur'an or hadith sources). When you open such a link, that site's own privacy terms apply; the developer is not responsible for the practices of those sites.</p>
+<h2>17. Changes and notice</h2>
+<p>This document may be updated from time to time. For significant changes, the effective date on this page is changed and, where necessary, you are informed in the App or on this page. If a new kind of processing requires explicit consent, your consent is requested again.</p>
+<h2>18. Contact</h2>
+<p>If you have questions about this document or about the processing of your personal data, you can contact Abdurrezzak Kargı at abdurrezzakkargi@gmail.com.</p>
+</section>
 </main>
 <footer>© 2026 Manen · <a href="mailto:abdurrezzakkargi@gmail.com">abdurrezzakkargi@gmail.com</a> · <a href="../gizlilik/">Gizlilik Politikası</a> · <a href="../kullanim-sartlari/">Kullanım Şartları</a> · <a href="../hesap-silme/">Hesap silme</a></footer>
 </body>
