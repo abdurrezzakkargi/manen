@@ -1,6 +1,6 @@
 # Manen
 
-Manen iOS uygulamasının gizlilik politikası ve kullanım şartları.
+Manen uygulamasının (iPhone ve Android) gizlilik politikası, kullanım şartları ve hesap silme sayfası.
 
 - Gizlilik Politikası: https://abdurrezzakkargi.github.io/manen/gizlilik/
 - Kullanım Şartları: https://abdurrezzakkargi.github.io/manen/kullanim-sartlari/
